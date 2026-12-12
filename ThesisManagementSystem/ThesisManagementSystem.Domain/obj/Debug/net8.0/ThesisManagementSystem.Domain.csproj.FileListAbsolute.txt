@@ -1,0 +1,12 @@
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\bin\Debug\net8.0\ThesisManagementSystem.Domain.deps.json
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\bin\Debug\net8.0\ThesisManagementSystem.Domain.dll
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\bin\Debug\net8.0\ThesisManagementSystem.Domain.pdb
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ThesisManagementSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ThesisManagementSystem.Domain.AssemblyInfoInputs.cache
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ThesisManagementSystem.Domain.AssemblyInfo.cs
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ThesisManagementSystem.Domain.csproj.CoreCompileInputs.cache
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ThesisManagementSystem.Domain.sourcelink.json
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ThesisManagementSystem.Domain.dll
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\refint\ThesisManagementSystem.Domain.dll
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ThesisManagementSystem.Domain.pdb
+E:\C# Project\ThesisManagementSystem\ThesisManagementSystem\ThesisManagementSystem.Domain\obj\Debug\net8.0\ref\ThesisManagementSystem.Domain.dll
